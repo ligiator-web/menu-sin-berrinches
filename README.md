@@ -9,4 +9,3 @@ Página de ventas estática (un solo `index.html`). Precio: **US$6,99**.
 
 Contacto: inversionesdigitalesdv@gmail.com
 
-Pendiente antes de pasar tráfico: la foto y el nombre del/la nutricionista responsable.
