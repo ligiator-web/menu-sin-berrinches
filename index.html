@@ -100,7 +100,7 @@ footer a{color:#fff}
   <p class="sub">Menús listos, etapa por etapa, para que tu hijo pruebe comida nueva con calma — con recetas simples, seguras y sin sal ni azúcar agregados.</p>
   <div class="video" aria-label="Video de presentación"><div class="play"></div>[VIDEO DE PRESENTACIÓN AQUÍ]</div>
   <a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a>
-  <p class="under">[PRECIO] · pago único · acceso inmediato</p>
+  <p class="under">US$6,99 · pago único · acceso inmediato</p>
 </div></section>
 
 <section class="alt"><div class="wrap">
@@ -198,7 +198,7 @@ footer a{color:#fff}
 <section class="alt" id="precio"><div class="wrap">
   <div class="price">
     <p style="font-weight:800">Todo esto por</p>
-    <div class="v">[PRECIO]</div>
+    <div class="v">US$6,99</div>
     <p class="under">pago único · acceso inmediato</p>
     <ul>
       <li>✅ 66 recetas en 3 fases</li>
@@ -245,7 +245,7 @@ footer a{color:#fff}
 <section><div class="wrap" style="text-align:center">
   <h2>Tu hijo no tiene que comérselo todo hoy.<br>Necesita un camino.</h2>
   <a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a>
-  <p class="under">[PRECIO] · acceso inmediato · garantía de 30 días</p>
+  <p class="under">US$6,99 · acceso inmediato · garantía de 30 días</p>
 </div></section>
 
 <footer>
@@ -266,7 +266,7 @@ footer a{color:#fff}
   }
   document.querySelectorAll("a.buy").forEach(a=>{
     a.href = checkoutHref();
-    a.addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout"); });
+    a.addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:6.99,currency:"USD"}); });
   });
   const st = document.getElementById("sticky"), hero = document.getElementById("topo");
   addEventListener("scroll", ()=>{ st.classList.toggle("show", scrollY > hero.offsetHeight); }, {passive:true});
