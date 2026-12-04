@@ -7,4 +7,4 @@ Página de ventas estática (un solo `index.html`). Precio: **US$6,99**.
 - URL en vivo: https://menu-sin-berrinches.mesaleve.workers.dev
 - Repo: https://github.com/ligiator-web/menu-sin-berrinches
 
-Pendiente antes de pasar tráfico: reemplazar los marcadores `[TESTIMONIO REAL AQUÍ]` y `[CORREO DE SOPORTE]`.
+Pendiente antes de pasar tráfico: reemplazar el marcador `[CORREO DE SOPORTE]` y la foto del nutricionista.
