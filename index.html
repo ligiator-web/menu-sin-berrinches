@@ -45,7 +45,10 @@ section{padding:54px var(--px)}
 .hero-pill{display:flex;align-items:center;gap:9px;background:var(--verde);border-radius:14px;box-shadow:0 4px 12px -6px rgba(30,107,53,.6);padding:11px 12px}
 .hero-pill .emo{font-style:normal;font-size:19px;line-height:1;flex:none}
 .hero-pill span{font-size:12.5px;font-weight:700;color:#fff;line-height:1.3;letter-spacing:-.01em}
-.hero-img{display:block;width:100%;max-width:440px;height:auto;margin:0 auto 24px}
+.vsl-wrap{position:relative;width:84%;max-width:330px;margin:0 auto 30px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#FF9A3C;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.vsl-wrap video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.demo-video{width:84%;max-width:330px;margin:26px auto 34px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;position:relative;background:#FF9A3C;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.demo-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .hero-sub{font-size:16px;line-height:1.7;color:var(--marrom-light);margin-bottom:26px}
 .hero-sub strong{color:var(--marrom);font-weight:800}
 .prova-mini{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;border:1px solid var(--creme-line);border-radius:999px;padding:11px 22px;margin:0 auto 32px;width:fit-content;max-width:100%;box-shadow:0 12px 24px -16px rgba(90,53,34,.55);font-size:14px;line-height:1.35;color:var(--marrom-light);text-align:left}
@@ -133,7 +136,7 @@ section{padding:54px var(--px)}
 .produto{background:var(--marrom);text-align:center}
 .produto-eyebrow{font-size:12px;font-weight:800;color:rgba(255,255,255,.62);text-transform:uppercase;letter-spacing:.14em;margin-bottom:var(--s3);line-height:1.5}
 .produto-inner{background:var(--creme);border-radius:var(--r-xl);padding:32px 26px 34px;box-shadow:var(--sh-3)}
-.produto-img{width:100%;max-width:300px;height:auto;display:block;margin:0 auto 24px}
+.produto-img{width:100%;max-width:420px;height:auto;display:block;margin:0 auto 24px}
 .produto-nome{font-size:27px;font-weight:800;color:var(--marrom);margin-bottom:8px;line-height:1.15}
 .produto-divider{height:1px;background:var(--creme-line);margin:28px 0}
 .checklist{list-style:none;text-align:left}
@@ -180,7 +183,7 @@ section{padding:54px var(--px)}
 .plano-card{background:#fff;border-radius:var(--r-xl);overflow:hidden;border:2px solid var(--marrom);box-shadow:6px 6px 0 var(--laranja)}
 .plano-titulo{background:var(--laranja);color:#fff;font-size:30px;font-weight:800;text-align:center;padding:30px var(--px) 20px;line-height:1.1}
 .plano-body{padding:28px 24px 32px}
-.plano-img{width:100%;height:auto;margin-bottom:var(--s3);display:block}
+.plano-img{width:100%;max-width:400px;height:auto;margin:0 auto var(--s3);display:block}
 .plano-sub{font-size:14px;font-weight:600;color:var(--marrom-light);margin:28px 0 14px;line-height:1.6}
 .preco-stack{margin:34px 0 28px;text-align:center;padding:24px 16px;background:#fff;border:1px solid var(--creme-line);border-radius:var(--r-md)}
 .preco-hoje-label{font-size:11.5px;color:var(--marrom-soft);font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:6px}
@@ -268,7 +271,8 @@ footer p{margin-bottom:12px}
     <div class="hero-pill"><i class="emo">🛒</i><span>Lista de compras incluida</span></div>
     <div class="hero-pill"><i class="emo">🥄</i><span>Textura justa para cada etapa</span></div>
   </div>
-  <!-- PLACEHOLDER-VIDEO-HERO: el original tiene aquí un video vertical 9:16 (VSL de ~330px). Aún no hay video propio; se muestra el mockup del producto. Para añadirlo: reemplazar la <img class="hero-img"> por un <video> con las mismas medidas. -->
+  <!-- VIDEO-HERO: igual que el original (video vertical 9:16 de ~330px, mudo, autoplay, loop). Video propio sin audio: recorrido por el producto y recetas reales del PDF. -->
+  <div class="vsl-wrap"><video id="vsl" muted loop autoplay playsinline preload="metadata" poster="assets/hero-tour-poster.jpg" width="540" height="960" aria-label="Recorrido por el Menú Sin Berrinches: recetas, menú semanal y bonos"><source src="assets/hero-tour.webm" type="video/webm"><source src="assets/hero-tour.mp4" type="video/mp4"></video></div>
   <img class="hero-img" src="assets/mockup-bundle.webp" alt="Menú Sin Berrinches con sus 3 bonos, el menú semanal en el celular y dos recetas" width="1200" height="857">
   <p class="hero-sub"><strong>66 recetas</strong> divididas en menús por edad, <strong>de los 6 meses a los 2 años</strong>, con lista de compras lista y <strong>12 semanas de menú</strong> ya armadas.</p>
   <!-- PLACEHOLDER-AVATARES-PRUEBA-SOCIAL: el original muestra 4–5 fotos de mamás junto al contador. Sin fotos propias: solo texto. -->
@@ -285,7 +289,7 @@ footer p{margin-bottom:12px}
     <p class="demo-sub">Receta por receta, con la <strong>edad justa</strong>, el tiempo de preparación y el paso a paso.</p>
     <p class="demo-eyebrow">Mira algunas recetas por dentro</p>
   </div>
-  <div class="carousel-wrapper"><div class="carousel-track"><div class="carousel-item"><img src="assets/receta-9.webp" alt="Fase 1 · Receta 1: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-10.webp" alt="Fase 1 · Receta 2: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-11.webp" alt="Fase 1 · Receta 3: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-12.webp" alt="Fase 1 · Receta 4: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-45.webp" alt="Fase 2 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-75.webp" alt="Fase 3 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-9.webp" alt="Fase 1 · Receta 1: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-10.webp" alt="Fase 1 · Receta 2: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-11.webp" alt="Fase 1 · Receta 3: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-12.webp" alt="Fase 1 · Receta 4: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-45.webp" alt="Fase 2 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-75.webp" alt="Fase 3 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div></div></div>
+  <div class="demo-video"><video id="demovid" muted loop playsinline preload="none" poster="assets/recetas-por-dentro-poster.jpg" width="540" height="960" data-webm="assets/recetas-por-dentro.webm" data-mp4="assets/recetas-por-dentro.mp4" aria-label="Páginas reales de recetas del Menú Sin Berrinches"></video></div>
   <div class="demo-cta"><a class="btn buy" href="#">QUIERO MI MENÚ</a></div>
 </section>
 
@@ -339,7 +343,7 @@ footer p{margin-bottom:12px}
 <section class="produto">
   <p class="produto-eyebrow">Recibirás acceso inmediato a:</p>
   <div class="produto-inner">
-    <img class="produto-img" src="assets/libro-principal.webp" alt="Menú Sin Berrinches" width="640" height="808" loading="lazy">
+    <img class="produto-img" src="assets/mockup-producto.webp" alt="Menú Sin Berrinches: la caja del producto y el menú semanal en el celular" width="900" height="889" loading="lazy">
     <h2 class="produto-nome">Menú Sin Berrinches</h2>
     <div class="produto-divider"></div>
     <ul class="checklist"><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>66 recetas organizadas por edad</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>12 semanas de menú listas, de los 6 meses a los 2 años</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Recetas listas en 3 a 25 minutos</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Desayuno, almuerzo, merienda y cena organizados</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Lista de compras y tabla de sustituciones</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Guía de seguridad: cortes seguros, arcadas vs. atragantamiento</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Acceso inmediato en PDF, para el celular o para imprimir</span></li></ul>
@@ -352,7 +356,7 @@ footer p{margin-bottom:12px}
   <p class="bridge-sub">también recibirás…</p>
   <h2 class="bridge-titulo">3 BONOS<br>INCLUIDOS</h2>
 </section>
-<section class="bonuses"><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-1.webp" alt="Guía de Primeros Auxilios por Atragantamiento" width="560" height="768" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #1</span><h3>Guía de Primeros Auxilios por Atragantamiento</h3><div class="bonus-divider"></div><p>El paso a paso para bebés y niños, con cartel para la nevera, para que puedas actuar con calma si lo necesitas.</p></div></div><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-2.webp" alt="20 Postres y Meriendas Sin Azúcar" width="560" height="768" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #2</span><h3>20 Postres y Meriendas Sin Azúcar</h3><div class="bonus-divider"></div><p>Dulces endulzados solo con fruta, con la edad mínima en cada receta. Él también merece un dulce, sin que te preocupes.</p></div></div><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-3.webp" alt="Planner de Alimentación Complementaria" width="560" height="768" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #3</span><h3>Planner de Alimentación Complementaria</h3><div class="bonus-divider"></div><p>Registra exposiciones, alérgenos e hitos, como la primera fruta o la primera vez comiendo solo, y llévalo al pediatra.</p></div></div></section>
+<section class="bonuses"><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-1.webp" alt="Guía de Primeros Auxilios por Atragantamiento" width="560" height="741" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #1</span><h3>Guía de Primeros Auxilios por Atragantamiento</h3><div class="bonus-divider"></div><p>El paso a paso para bebés y niños, con cartel para la nevera, para que puedas actuar con calma si lo necesitas.</p></div></div><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-2.webp" alt="20 Postres y Meriendas Sin Azúcar" width="560" height="741" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #2</span><h3>20 Postres y Meriendas Sin Azúcar</h3><div class="bonus-divider"></div><p>Dulces endulzados solo con fruta, con la edad mínima en cada receta. Él también merece un dulce, sin que te preocupes.</p></div></div><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-3.webp" alt="Planner de Alimentación Complementaria" width="560" height="741" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #3</span><h3>Planner de Alimentación Complementaria</h3><div class="bonus-divider"></div><p>Registra exposiciones, alérgenos e hitos, como la primera fruta o la primera vez comiendo solo, y llévalo al pediatra.</p></div></div></section>
 
 <!-- 9 · TESTIMONIOS -->
 <section class="depoimentos">
@@ -378,7 +382,7 @@ footer p{margin-bottom:12px}
   <div class="plano-card">
     <div class="plano-titulo">MENÚ<br>COMPLETO</div>
     <div class="plano-body">
-      <img class="plano-img" src="assets/mockup-bundle.webp" alt="Menú Sin Berrinches con 3 bonos" width="1200" height="857" loading="lazy">
+      <img class="plano-img" src="assets/mockup-bundle.webp" alt="Menú Sin Berrinches con 3 bonos, el menú semanal en el celular y dos recetas" width="1000" height="1177" loading="lazy">
       <p class="plano-sub">Todo lo que recibes en el Menú Completo:</p>
       <ul class="checklist"><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Menú Sin Berrinches completo, con las 66 recetas</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>12 semanas de menú y listas de compras</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Guía de seguridad y tabla de sustituciones</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #1 · Guía de Primeros Auxilios por Atragantamiento</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #2 · 20 Postres y Meriendas Sin Azúcar</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #3 · Planner de Alimentación Complementaria</span></li></ul>
       <div class="preco-stack">
@@ -453,6 +457,13 @@ footer p{margin-bottom:12px}
 
 <div class="stick" id="stick"><div><b>US$11,99</b>Menú completo + 3 bonos</div><a class="btn buy" href="#">ASEGURAR ACCESO</a></div>
 
+<script>
+(function(){var v=document.getElementById("vsl");if(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}
+var d=document.getElementById("demovid");if(!d)return;var loaded=false;
+function load(){if(loaded)return;loaded=true;var s1=document.createElement("source");s1.src=d.getAttribute("data-webm");s1.type="video/webm";var s2=document.createElement("source");s2.src=d.getAttribute("data-mp4");s2.type="video/mp4";d.appendChild(s1);d.appendChild(s2);d.load();d.muted=true;var q=d.play();if(q&&q.catch)q.catch(function(){});}
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load();if(d.paused){var q=d.play();if(q&&q.catch)q.catch(function(){});}}else if(loaded){d.pause();}});},{rootMargin:"250px 0px"});io.observe(d);}else{load();}
+})();
+</script>
 <script>
   // >>> URL de checkout de Hotmart <<<
   const CHECKOUT_URL = "https://pay.hotmart.com/U108800792G?off=9wno1ftg&checkoutMode=10";
