@@ -475,7 +475,6 @@ if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es
   }
   document.querySelectorAll("a.buy").forEach(a=>{
     a.href = checkoutHref();
-    a.addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:11.99,currency:"USD"}); });
   });
   const st = document.getElementById("stick"), hero = document.getElementById("topo");
   addEventListener("scroll", ()=>{ st.classList.toggle("show", scrollY > hero.offsetHeight); }, {passive:true});
