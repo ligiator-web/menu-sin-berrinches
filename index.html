@@ -383,7 +383,7 @@ footer p{margin-bottom:12px}
       <ul class="checklist"><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Menú Sin Berrinches completo, con las 66 recetas</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>12 semanas de menú y listas de compras</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Guía de seguridad y tabla de sustituciones</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #1 · Guía de Primeros Auxilios por Atragantamiento</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #2 · 20 Postres y Meriendas Sin Azúcar</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #3 · Planner de Alimentación Complementaria</span></li></ul>
       <div class="preco-stack">
         <p class="preco-hoje-label">Tu acceso completo por</p>
-        <div class="preco-valor"><span class="m">US$</span><span class="n">6,99</span></div>
+        <div class="preco-valor"><span class="m">US$</span><span class="n">11,99</span></div>
         <p class="preco-ancora">Pago único. Menú completo + 3 bonos incluidos.</p>
       </div>
       <a class="btn buy" href="#">ASEGURAR MI ACCESO AHORA</a>
@@ -451,7 +451,7 @@ footer p{margin-bottom:12px}
   <p class="legal"><a href="#terminos">Términos de uso</a> · <a href="#privacidad">Política de privacidad</a></p>
 </footer>
 
-<div class="stick" id="stick"><div><b>US$6,99</b>Menú completo + 3 bonos</div><a class="btn buy" href="#">ASEGURAR ACCESO</a></div>
+<div class="stick" id="stick"><div><b>US$11,99</b>Menú completo + 3 bonos</div><a class="btn buy" href="#">ASEGURAR ACCESO</a></div>
 
 <script>
   // >>> URL de checkout de Hotmart <<<
@@ -464,7 +464,7 @@ footer p{margin-bottom:12px}
   }
   document.querySelectorAll("a.buy").forEach(a=>{
     a.href = checkoutHref();
-    a.addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:6.99,currency:"USD"}); });
+    a.addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:11.99,currency:"USD"}); });
   });
   const st = document.getElementById("stick"), hero = document.getElementById("topo");
   addEventListener("scroll", ()=>{ st.classList.toggle("show", scrollY > hero.offsetHeight); }, {passive:true});
