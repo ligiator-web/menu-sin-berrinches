@@ -9,7 +9,7 @@
 <meta property="og:description" content="Menús listos, etapa por etapa, para bebés de 6 meses a 2 años.">
 <meta name="robots" content="index,follow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <!-- META PIXEL -->
 <script>
@@ -25,244 +25,436 @@ fbq('track', 'PageView');
 <!-- /META PIXEL -->
 
 <style>
-:root{--cream:#FFF8EF;--peach:#F6A57A;--peach-d:#E8895A;--sage:#8DB596;--brown:#4A3B32;--rose:#FBE3D6}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:hidden}
-body{font-family:Nunito,system-ui,sans-serif;color:var(--brown);background:var(--cream);line-height:1.55;font-size:17px;overflow-x:hidden}
-h1,h2,h3{font-family:'Baloo 2',Nunito,sans-serif;line-height:1.12}
-h1{font-size:clamp(2rem,7vw,3.2rem);font-weight:800}
-h2{font-size:clamp(1.6rem,5.5vw,2.3rem);font-weight:800;text-align:center;margin-bottom:1.2rem}
-h3{font-size:1.25rem;font-weight:800}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-section{padding:56px 0}
-.alt{background:#fff}
-.topbar{background:var(--sage);color:#fff;text-align:center;font-weight:700;font-size:14px;line-height:1.35;padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top));text-wrap:balance}
-.pill{display:inline-block;background:var(--rose);color:var(--peach-d);font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:14px}
-.btn{display:block;width:100%;max-width:440px;margin:22px auto 8px;text-align:center;background:var(--peach);color:#fff;font-weight:800;font-size:1.1rem;line-height:1.25;text-decoration:none;padding:18px 22px;border-radius:16px;min-height:44px;box-shadow:0 8px 0 var(--peach-d),0 12px 24px rgba(232,137,90,.35);transition:transform .1s}
-.btn:active{transform:translateY(4px);box-shadow:0 4px 0 var(--peach-d)}
-.under{text-align:center;font-size:14px;opacity:.8}
-.hero{text-align:center;padding-top:36px}
-.hero p.sub{font-size:1.15rem;max-width:640px;margin:16px auto 24px}
-.video{position:relative;width:min(320px,80vw);aspect-ratio:9/16;margin:0 auto;border-radius:24px;background:linear-gradient(160deg,var(--peach),#F9C8A8);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff;font-weight:800;box-shadow:0 14px 30px rgba(74,59,50,.15)}
-.play{width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
-.play:after{content:"";border-left:24px solid var(--peach-d);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
-.grid{display:grid;gap:16px}
-@media(min-width:760px){.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1100px){.g4{grid-template-columns:repeat(4,1fr)}}
-.card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 6px 20px rgba(74,59,50,.07);border:1px solid #f1e3d5}
-.alt .card{background:var(--cream)}
-.ph{border-top:6px solid var(--peach)}.ph.s{border-top-color:var(--sage)}.ph.y{border-top-color:#E9B949}
-.ph .age{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:1px;opacity:.7}
-.ph .em{font-size:2.4rem}
-.carousel{display:flex;gap:14px;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;padding:6px 4px 16px;overscroll-behavior-x:contain}
-.carousel .card{min-width:210px;scroll-snap-align:start;text-align:center}
-.carousel .em{font-size:3rem}
-.carousel small{display:block;opacity:.75;font-weight:700;font-size:14px}
-.story{max-width:720px;margin:0 auto}
-.story p{margin-bottom:14px}
-.quote{background:var(--rose);border-radius:18px;padding:18px 22px;font-family:'Baloo 2';font-size:1.4rem;font-weight:800;text-align:center;margin-top:18px}
-.checks{list-style:none;max-width:640px;margin:0 auto}
-.checks li{background:#fff;border-radius:14px;padding:14px 16px;margin-bottom:10px;font-weight:600}
-.step{display:flex;gap:14px;align-items:flex-start}
-.step b.n{flex:0 0 44px;height:44px;border-radius:50%;background:var(--sage);color:#fff;font-family:'Baloo 2';font-size:1.4rem;display:flex;align-items:center;justify-content:center}
-.list{list-style:none;max-width:680px;margin:0 auto}
-.list li{padding:12px 0;border-bottom:1px dashed #e7d3c1;font-weight:600}
-.bonus{border:2px dashed var(--peach)}
-.bonus .t{color:var(--peach-d);font-weight:800;font-size:14px;text-transform:uppercase}
-.ph-test{min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;color:#a08c7d;font-weight:700;border:2px dashed #e3cdb9;background:#fff}
-.price{max-width:460px;margin:0 auto;background:#fff;border:3px solid var(--peach);border-radius:26px;padding:28px 22px;text-align:center;box-shadow:0 16px 40px rgba(232,137,90,.2)}
-.price .v{font-family:'Baloo 2';font-size:3.6rem;font-weight:800;color:var(--peach-d);line-height:1}
-.price ul{list-style:none;text-align:left;margin:18px 0}
-.price li{padding:6px 0}
-.pay{font-size:14px;opacity:.75;margin-top:8px}
-.guar{display:flex;gap:20px;align-items:center;max-width:720px;margin:0 auto;flex-wrap:wrap;justify-content:center;text-align:center}
-.seal{width:130px;height:130px;border-radius:50%;background:var(--sage);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Baloo 2';font-weight:800;box-shadow:0 0 0 8px #d7e8db}
-.seal b{font-size:2.6rem;line-height:1}
-.guar p{flex:1 1 260px;min-width:min(260px,100%)}
-.guar .btn{flex:1 1 100%}
-details{background:#fff;border-radius:14px;margin-bottom:10px;padding:16px 18px;max-width:760px;margin-left:auto;margin-right:auto}
-summary{font-weight:800;cursor:pointer}
-details p{margin-top:10px}
-footer{background:var(--brown);color:#f3e6da;text-align:center;font-size:14px;padding:30px 20px calc(110px + env(safe-area-inset-bottom))}
-footer a{color:#fff;display:inline-block;padding:6px 2px}
-footer .mail{overflow-wrap:anywhere;word-break:break-word}
-footer .legal{margin-top:4px}
-.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px;padding-bottom:max(10px,env(safe-area-inset-bottom));background:rgba(255,248,239,.96);box-shadow:0 -4px 14px rgba(0,0,0,.08);transform:translateY(120%);transition:transform .25s;z-index:20}
-.sticky.show{transform:none}
-.sticky .btn{margin:0 auto;padding:14px;min-height:48px}
-@media(min-width:900px){.sticky{display:none}}
-
-@media(max-width:399px){
-  section{padding:44px 0}
-  .btn{padding:16px 16px;font-size:1.05rem}
-  .price .v{font-size:3.1rem}
-  .wrap{padding:0 16px}
-}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:17px;-webkit-text-size-adjust:100%;background:#FFF6E3;scroll-behavior:smooth}
+:root{--creme:#FFF6E3;--creme-dark:#F3E4C6;--creme-line:#E8D6B3;--marrom:#5A3522;--marrom-light:#7A5540;--marrom-soft:#9A7A64;--laranja:#FF6B4A;--laranja-dark:#D94B2B;--laranja-soft:#FFE9E2;--verde:#1E6B35;--btn:#177A3C;--red:#C4401F;--preto:#1E1208;--branco:#fff;--s1:8px;--s2:14px;--s3:22px;--s4:32px;--s5:44px;--s6:60px;--r-sm:12px;--r-md:18px;--r-lg:24px;--r-xl:30px;--px:17px;
+--sh-1:0 1px 3px rgba(90,53,34,.06),0 4px 16px rgba(90,53,34,.06);--sh-2:0 2px 6px rgba(90,53,34,.07),0 12px 32px rgba(90,53,34,.10);--sh-3:0 4px 12px rgba(90,53,34,.10),0 20px 48px rgba(90,53,34,.14)}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;background:var(--creme);color:var(--marrom);overflow-x:hidden;max-width:460px;margin:0 auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;line-height:1.6;position:relative}
 img{max-width:100%;height:auto}
+h1,h2,h3,.ideal-titulo,.produto-nome,.bridge-titulo,.autoridade-nome,.plano-titulo{font-family:'Bricolage Grotesque','Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(30px,8.4vw,38px);font-weight:800;line-height:1.05}
+h2{font-size:clamp(26px,7.4vw,31px);font-weight:800;line-height:1.1}
+p{text-wrap:pretty}
+section{padding:54px var(--px)}
+.topbar{background:var(--red);color:#fff;text-align:center;padding:11px var(--px);padding-top:max(11px,env(safe-area-inset-top));font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;line-height:1.4}
+/* HERO */
+.hero{padding:40px var(--px) 72px;text-align:center;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#FFE9C9 0,#FFF6E3 420px)}
+.hero h1{margin-bottom:26px;color:var(--marrom)}
+.hero h1 em,.prat h2 em{font-style:normal;background:linear-gradient(transparent 60%,rgba(255,107,74,.3) 60%);padding:0 2px}
+.hero-pills{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 30px;text-align:left}
+.hero-pill{display:flex;align-items:center;gap:9px;background:var(--verde);border-radius:14px;box-shadow:0 4px 12px -6px rgba(30,107,53,.6);padding:11px 12px}
+.hero-pill .emo{font-style:normal;font-size:19px;line-height:1;flex:none}
+.hero-pill span{font-size:12.5px;font-weight:700;color:#fff;line-height:1.3;letter-spacing:-.01em}
+.hero-img{display:block;width:100%;max-width:330px;margin:0 auto 30px;border-radius:22px;box-shadow:0 10px 30px rgba(90,53,34,.22);aspect-ratio:1/1;object-fit:cover}
+.hero-sub{font-size:16px;line-height:1.7;color:var(--marrom-light);margin-bottom:26px}
+.hero-sub strong{color:var(--marrom);font-weight:800}
+.prova-mini{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;border:1px solid var(--creme-line);border-radius:999px;padding:11px 22px;margin:0 auto 32px;width:fit-content;max-width:100%;box-shadow:0 12px 24px -16px rgba(90,53,34,.55);font-size:14px;line-height:1.35;color:var(--marrom-light);text-align:left}
+.prova-mini b{color:var(--marrom)}
+.btn{display:block;width:100%;background:var(--btn);background-image:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0));color:#fff;font-family:inherit;font-size:15.5px;font-weight:800;padding:19px 18px;border-radius:999px;border:2px solid var(--marrom);box-shadow:3px 3px 0 var(--marrom);cursor:pointer;text-decoration:none;text-align:center;letter-spacing:.05em;text-transform:uppercase;line-height:1.25;transition:transform .12s ease,box-shadow .12s ease}
+.btn:hover{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--marrom)}
+.btn:active{transform:scale(.98)}
+.trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:22px 0 0}
+.trust li{font-size:12px;font-weight:700;color:var(--marrom-light);white-space:nowrap}
+@media(max-width:379px){.trust{gap:6px 10px}.trust li{font-size:11px}}
+.chuva-pao{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.chuva-pao span{position:absolute;top:-70px;left:var(--x);font-size:var(--t);opacity:0;animation:caiPao var(--d) linear var(--a) infinite}
+@keyframes caiPao{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}8%{opacity:.5}85%{opacity:.5}100%{transform:translate3d(var(--v),1000px,0) rotate(var(--r));opacity:0}}
+/* rounded stacked sections */
+.demo,.dor,.ideal,.produto,.depoimentos,.garantia,.autoridade,.acesso,.faq{border-radius:34px 34px 0 0;margin-top:-34px;position:relative;z-index:1;padding-top:88px}
+.demo,.dor,.prat,.bonuses,.planos,.garantia,.autoridade,.acesso{padding-bottom:92px}
+/* DEMO */
+.demo{background:var(--marrom);padding-left:0;padding-right:0;text-align:center;padding-top:84px;padding-bottom:40px}
+.demo-inner,.demo-cta{padding:0 var(--px)}
+.demo-topo,.demo-eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#FFB199}
+.demo-topo{margin-bottom:14px}
+.demo h2{color:#fff;margin-bottom:14px}
+.demo-sub{font-size:15px;color:rgba(255,255,255,.78);line-height:1.66;text-align:left}
+.demo-sub strong{color:#fff}
+.demo-eyebrow{margin:40px 0 22px}
+.carousel-wrapper{width:100%;overflow:hidden;margin-bottom:32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.carousel-track{display:flex;gap:12px;width:max-content;padding:10px 8px 14px;animation:scrollCarousel 40s linear infinite}
+.carousel-item{flex:0 0 82vw;max-width:330px;margin:0 4px;border-radius:var(--r-md);overflow:hidden;background:#fff;box-shadow:var(--sh-1);border:1px solid rgba(255,255,255,.15)}
+.carousel-item:nth-child(odd){transform:rotate(-1.6deg)}
+.carousel-item:nth-child(even){transform:rotate(1.6deg) translateY(6px)}
+.carousel-item img{width:100%;height:auto;display:block}
+@keyframes scrollCarousel{to{transform:translateX(-50%)}}
+.demo-cta{margin-top:8px}
+/* FASES */
+.fases{padding:52px var(--px) 44px;background:#fff;text-align:center;overflow:hidden}
+.fases h2{color:var(--marrom);font-size:clamp(25px,7vw,32px);line-height:1.1}
+.fases-olho{display:block;margin-bottom:10px;font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#C2410C}
+.fases-sub{margin:12px 0 0;font-size:14px;line-height:1.45;color:var(--marrom);opacity:.8}
+.fases-grade{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px auto 0;text-align:left}
+.fases-grade>div{background:#fffaf2;border:1px solid #f1ddc4;border-radius:16px;padding:12px 11px 13px;box-shadow:0 5px 14px #5a352210}
+.fases-grade>div:last-child{grid-column:1/-1}
+.fases-topo{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px}
+.fases-topo i{font-style:normal;font-size:22px;line-height:1}
+.fases-topo span{background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:4px 8px;border-radius:20px;white-space:nowrap}
+.fases-grade b{display:block;color:var(--marrom);font-size:14px;line-height:1.25;margin-bottom:3px}
+.fases-grade small{display:block;font-size:12px;line-height:1.4;color:#6d5c50}
+.fases h2.fav-titulo{margin-top:44px}
+.fav-janela{overflow:hidden;margin:20px calc(var(--px) * -1) 0;padding:4px 0 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.fav-trilho{display:flex;width:max-content;animation:favorre 34s linear infinite}
+.fav-trilho figure{width:180px;margin:0 12px 0 0;background:#fff;border:1px solid #f1ddc4;border-radius:16px;overflow:hidden}
+.fav-emo{display:grid;place-items:center;height:120px;font-size:56px;background:linear-gradient(160deg,#FFE9E2,#FFF0D6)}
+.fav-trilho figcaption{padding:10px 6px 12px;font-size:12px;line-height:1.3;color:#6d5c50}
+.fav-trilho figcaption b{display:block;color:var(--marrom);font-size:12.5px;text-transform:uppercase;margin-bottom:3px}
+@keyframes favorre{to{transform:translateX(-50%)}}
+/* DOR */
+.dor{background:var(--marrom);text-align:center;border-radius:0;margin-top:0;padding-top:20px}
+.dor h2{color:#fff;margin-bottom:28px}
+.dor h2 em{font-style:normal;color:var(--laranja)}
+.dor p{font-size:16px;color:rgba(255,255,255,.74);line-height:1.75;margin-bottom:20px;text-align:left}
+.dor strong{color:#fff;font-weight:800}
+.dor .btn,.ideal .btn{margin-top:14px}
+/* IDEAL */
+.ideal{background:var(--creme);padding-top:88px}
+.ideal-titulo{font-size:24px;font-weight:800;color:var(--marrom);text-align:center;line-height:1.24;margin:0 0 2px}
+.ideal-card-wrap{margin:58px 0 0}
+.ideal-card{position:relative;background:var(--red);color:#fff;border-radius:24px;padding:62px 24px 28px;text-align:center;box-shadow:0 16px 28px -18px rgba(217,75,43,.75)}
+.card-icon-img{position:absolute;left:50%;top:-46px;transform:translateX(-50%);width:92px;height:92px;border-radius:50%;background:#fff;border:5px solid var(--creme);box-shadow:0 12px 22px -10px rgba(90,53,34,.55);display:grid;place-items:center;font-size:42px;line-height:1}
+.ideal-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;font-weight:800;color:#fff;line-height:1.28;margin-bottom:10px;letter-spacing:-.01em}
+.ideal-card p{font-size:15px;color:#fff;opacity:.95;line-height:1.65}
+.ideal-cta{margin-top:40px}
+/* PRAT */
+.prat{padding:70px var(--px) 92px;text-align:center;background:radial-gradient(90% 50% at 50% 0%,var(--laranja-soft),var(--creme))}
+.prat h2{font-size:clamp(28px,8vw,34px);line-height:1.04;margin-bottom:14px}
+.prat-sub{font-size:15.5px;line-height:1.65;color:var(--marrom-light);max-width:34ch;margin:0 auto}
+.prat-sub strong{color:var(--marrom);font-weight:800}
+.prat-img{margin:32px auto 34px;max-width:420px}
+.prat-img img{display:block;width:100%;height:auto;border-radius:26px;box-shadow:0 26px 40px -22px rgba(90,53,34,.55);border:1px solid var(--creme-line)}
+.prat-passos{display:grid;gap:10px;margin:26px 0 0;text-align:left}
+.prat-passos>div{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--creme-line);border-radius:16px;padding:14px;box-shadow:var(--sh-1)}
+.prat-passos b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800;line-height:1}
+.prat-passos p{font-size:14.5px;line-height:1.5;color:var(--marrom-light)}
+.prat-passos strong{color:var(--marrom)}
+.prat .btn{margin-top:28px}
+/* PRODUTO */
+.produto{background:var(--marrom);text-align:center}
+.produto-eyebrow{font-size:12px;font-weight:800;color:rgba(255,255,255,.62);text-transform:uppercase;letter-spacing:.14em;margin-bottom:var(--s3);line-height:1.5}
+.produto-inner{background:var(--creme);border-radius:var(--r-xl);padding:32px 26px 34px;box-shadow:var(--sh-3)}
+.produto-img{width:100%;height:auto;display:block;border-radius:var(--r-md);margin:0 auto 24px}
+.produto-nome{font-size:27px;font-weight:800;color:var(--marrom);margin-bottom:8px;line-height:1.15}
+.produto-divider{height:1px;background:var(--creme-line);margin:28px 0}
+.checklist{list-style:none;text-align:left}
+.checklist li{display:flex;align-items:flex-start;gap:12px;font-size:15px;color:var(--marrom);padding:14px 2px;border-bottom:1px solid var(--creme-line);line-height:1.45;font-weight:600}
+.checklist li:last-child{border-bottom:none;padding-bottom:0}
+.check-ico{width:22px;height:22px;background:var(--verde);border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.check-ico svg{width:12px;height:12px;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;fill:none;display:block}
+/* BONUS */
+.bonus-bridge{background:var(--marrom);text-align:center;padding:64px var(--px) 34px}
+.bridge-eyebrow{font-size:11.5px;color:rgba(255,255,255,.5);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px;font-weight:800}
+.bridge-sub{font-size:15px;color:rgba(255,255,255,.6);margin-bottom:10px;font-style:italic}
+.bridge-titulo{font-size:40px;font-weight:800;color:#fff;letter-spacing:-.03em;line-height:1.06}
+.bonuses{background:var(--marrom);padding:0 var(--px) 92px}
+.bonus-card{background:var(--creme);border-radius:var(--r-xl);overflow:hidden;margin-bottom:20px;box-shadow:var(--sh-3)}
+.bonus-img-area{background:#fff;padding:14px 14px 0;border-bottom:1px solid var(--creme-line)}
+.bonus-img-area img{width:100%;height:290px;display:block;object-fit:contain;object-position:center top}
+.bonus-body{padding:26px 26px 30px;text-align:center}
+.bonus-num-tag{display:inline-block;background:var(--red);color:#fff;font-size:11.5px;font-weight:800;padding:6px 16px;border-radius:100px;margin-bottom:12px;letter-spacing:.1em;text-transform:uppercase}
+.bonus-body h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16.5px;font-weight:800;color:var(--marrom);line-height:1.3;margin-bottom:10px;letter-spacing:-.01em}
+.bonus-divider{height:1px;background:var(--creme-line);margin:14px 0}
+.bonus-body p{font-size:14.5px;color:var(--marrom-light);line-height:1.62}
+/* DEPOIMENTOS */
+.depoimentos{background:var(--creme);text-align:center;padding-left:0;padding-right:0}
+.depo-topo{padding:0 var(--px);margin-bottom:30px}
+.depo-topo h2{margin-bottom:12px}
+.depo-banner{position:relative;display:inline-block;margin-top:18px;padding:0 26px}
+.depo-pill{display:inline-block;background:linear-gradient(180deg,#FFE3DE,#FFD5CF);border:1.5px solid #F2A8A0;border-radius:999px;padding:11px 22px;font-size:14.5px;font-weight:600;color:var(--marrom);line-height:1.3;box-shadow:0 6px 14px -8px rgba(196,64,31,.5)}
+.depo-pill b{color:#B3141C;font-weight:800}
+.depo-banner svg{position:absolute;top:-10px;width:26px;height:26px;stroke:#F5A623;stroke-width:2.4;stroke-linecap:round;fill:none}
+.depo-banner svg.l{left:-2px}.depo-banner svg.r{right:-2px;transform:scaleX(-1)}
+.depo-arraste{font-size:15px;font-weight:700;color:var(--marrom-light);margin:6px 0 14px;text-align:center}
+.depo-carousel-wrapper{width:100%;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.depo-carousel-wrapper::-webkit-scrollbar{display:none}
+.depo-carousel-track{display:flex;gap:12px;width:max-content;padding:0 var(--px)}
+.depo-carousel-item{flex:0 0 90vw;max-width:380px;border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sh-2);background:#FFF7E9;scroll-snap-align:center;border:1px solid rgba(90,53,34,.12)}
+.depo-carousel-item img{width:100%;height:auto;display:block}
+.depo-cta{margin-top:36px;padding:0 var(--px)}
+/* PLANOS */
+.planos-bridge{text-align:center;padding:56px var(--px) 22px}
+.planos-bridge p{font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:800;letter-spacing:-.03em;color:var(--marrom);margin-bottom:10px;line-height:1.3}
+.arrow-bounce{display:inline-block;font-size:30px;color:var(--laranja);animation:arrowBounce 1.4s ease-in-out infinite;line-height:1}
+@keyframes arrowBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+.planos{padding:0 var(--px) 92px}
+.plano-card{background:#fff;border-radius:var(--r-xl);overflow:hidden;border:2px solid var(--marrom);box-shadow:6px 6px 0 var(--laranja)}
+.plano-titulo{background:var(--laranja);color:#fff;font-size:30px;font-weight:800;text-align:center;padding:30px var(--px) 20px;line-height:1.1}
+.plano-body{padding:28px 24px 32px}
+.plano-img{width:100%;height:auto;border-radius:var(--r-md);margin-bottom:var(--s3);display:block}
+.plano-sub{font-size:14px;font-weight:600;color:var(--marrom-light);margin:28px 0 14px;line-height:1.6}
+.preco-stack{margin:34px 0 28px;text-align:center;padding:24px 16px;background:#fff;border:1px solid var(--creme-line);border-radius:var(--r-md)}
+.preco-hoje-label{font-size:11.5px;color:var(--marrom-soft);font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:6px}
+.preco-valor{display:flex;align-items:baseline;justify-content:center;color:var(--marrom);line-height:1;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.03em}
+.preco-valor .m{font-size:30px;margin-right:6px}.preco-valor .n{font-size:62px}
+.preco-ancora{font-size:14.5px;font-weight:800;color:#B23A1E;text-align:center;line-height:1.55;margin-top:12px}
+.selos{margin-top:26px;display:flex;flex-direction:column;gap:12px}
+.selo-item{font-size:13.5px;color:var(--marrom-light);font-weight:700;display:flex;align-items:center;gap:10px;line-height:1.35}
+.selo-item svg{width:17px;height:17px;flex:none;stroke:var(--verde);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.atencao{text-align:center;font-size:13.5px;color:var(--marrom-light);margin:22px 0 0;line-height:1.5}
+/* GARANTIA */
+.garantia{background:#177A3C;text-align:center}
+.garantia-selo{display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.15);border:1.5px solid rgba(255,255,255,.3);border-radius:100px;padding:9px 20px;gap:9px;margin-bottom:var(--s3)}
+.garantia-selo svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.garantia-selo span{color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.garantia h2{color:#fff;margin-bottom:24px}
+.garantia>p{font-size:15.5px;color:rgba(255,255,255,.9);line-height:1.7;text-align:left}
+.gar-lista{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+.gar-item{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.12);border-radius:var(--r-sm);padding:15px 16px;text-align:left}
+.gar-ico{width:40px;height:40px;background:rgba(255,255,255,.2);border-radius:11px;display:flex;align-items:center;justify-content:center;flex:none}
+.gar-ico svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gar-item strong{display:block;color:#fff;font-size:15px;font-weight:800;margin-bottom:2px;line-height:1.25}
+.gar-item span{display:block;color:rgba(255,255,255,.72);font-size:12.5px;font-weight:500;line-height:1.3}
+.garantia .btn{margin-top:32px;background:#fff;color:#177A3C;border-color:#fff;box-shadow:none}
+/* AUTORIDADE */
+.autoridade{background:var(--creme);padding-top:88px}
+.autoridade-inner{background:#fff;border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--sh-2);border:1px solid rgba(90,53,34,.16)}
+.autoridade-inner>img{width:100%;height:auto;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 12%;display:block;clip-path:ellipse(118% 94% at 50% 0)}
+.autoridade-text{padding:14px 28px 38px}
+.autoridade-eyebrow{font-size:11.5px;color:var(--marrom-light);font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px;text-align:center;line-height:1.5}
+.autoridade-nome{font-size:30px;font-weight:800;color:var(--red);letter-spacing:-.02em;margin-bottom:22px;text-align:center}
+.autoridade-bio{font-size:15px;color:var(--marrom-light);line-height:1.72;margin-bottom:16px}
+.autoridade-bio strong{color:var(--marrom)}
+.autoridade-quote{font-family:'Bricolage Grotesque',sans-serif;font-style:italic;font-weight:700;font-size:18px;line-height:1.35;color:var(--marrom);text-align:center;margin-top:20px}
+/* ACESSO */
+.acesso{background:var(--marrom);text-align:center}
+.acesso h2{color:#fff;margin-bottom:8px}
+.acesso-sub{font-size:14.5px;color:rgba(255,255,255,.6);line-height:1.6;margin-bottom:30px}
+.passos{display:flex;flex-direction:column;text-align:left;position:relative}
+.passo{display:flex;gap:14px;align-items:flex-start;position:relative;padding-bottom:24px}
+.passo:last-child{padding-bottom:0}
+.passo::before{content:'';position:absolute;left:21px;top:46px;bottom:-2px;width:2px;background:rgba(255,107,74,.35)}
+.passo:last-child::before{display:none}
+.passo-ico{width:44px;height:44px;border-radius:13px;border:2px solid var(--laranja);display:flex;align-items:center;justify-content:center;flex:none;position:relative;z-index:1}
+.passo-ico svg{width:22px;height:22px;stroke:var(--laranja);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.passo-txt{padding-top:2px;color:rgba(255,255,255,.78);font-size:14.5px;line-height:1.55}
+.passo-txt strong{color:#fff}
+.passo-num{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#FFB199;display:block;margin-bottom:3px}
+.passo-txt h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16.5px;font-weight:800;color:#fff;letter-spacing:-.01em;margin-bottom:3px;line-height:1.3}
+/* FAQ */
+.faq{background:var(--creme)}
+.faq h2{margin-bottom:26px;text-align:center}
+.faq-item{background:#fff;border-radius:var(--r-sm);margin-bottom:12px;overflow:hidden;box-shadow:var(--sh-1);border:1px solid rgba(90,53,34,.16);transition:box-shadow .25s ease,border-color .25s ease}
+.faq-item.open{border-color:var(--laranja);box-shadow:0 14px 26px -18px rgba(217,75,43,.6)}
+.faq-question{width:100%;background:none;border:none;text-align:left;padding:19px 18px;font-family:inherit;font-size:15px;font-weight:700;color:var(--marrom);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;line-height:1.42;min-height:44px}
+.faq-arrow{width:26px;height:26px;background:var(--creme);border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;font-size:10px;color:var(--laranja-dark);transition:transform .25s ease,background .2s ease}
+.faq-item.open .faq-arrow{transform:rotate(180deg);background:var(--laranja);color:#fff}
+.faq-answer{max-height:0;overflow:hidden;font-size:14.5px;color:var(--marrom-light);line-height:1.7;padding:0 18px;transition:max-height .32s ease,padding .28s ease}
+.faq-item.open .faq-answer{max-height:600px;padding:0 18px 18px}
+.faq .demo-cta{margin-top:36px;padding:0}
+footer{background:var(--preto);color:rgba(255,255,255,.4);font-size:12.5px;text-align:center;padding:44px 24px 104px;line-height:1.85;position:relative;z-index:1}
+footer strong{color:rgba(255,255,255,.7)}
+footer a{color:rgba(255,255,255,.7);display:inline-block;padding:4px 2px}
+footer .mail{overflow-wrap:anywhere;word-break:break-word}
+footer p{margin-bottom:12px}
+/* STICKY */
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:9000;max-width:460px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,249,240,.97);backdrop-filter:blur(8px);border-top:2px solid var(--marrom);transform:translateY(115%);transition:transform .3s ease}
+.stick.show{transform:none}
+.stick div{flex:1;font-size:12px;font-weight:700;color:var(--marrom-light);line-height:1.25}
+.stick div b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:20px;color:var(--marrom)}
+.stick .btn{width:auto;padding:13px 18px;font-size:13.5px;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.chuva-pao{display:none}.carousel-track,.fav-trilho,.arrow-bounce{animation:none}.carousel-wrapper,.fav-janela{overflow-x:auto}}
 </style>
 </head>
 <body>
-<div class="topbar">🥄 Acceso inmediato por correo · Garantía de 7 días</div>
+<div class="topbar">🥄 Acceso inmediato por correo · 7 días de garantía</div>
 
-<section class="hero" id="topo"><div class="wrap">
-  <span class="pill">Para bebés de 6 meses a 2 años</span>
-  <h1>La hora de comer no tiene por qué ser una batalla.</h1>
-  <p class="sub">Menús listos, etapa por etapa, para que tu hijo pruebe comida nueva con calma — con recetas simples, seguras y sin sal ni azúcar agregados.</p>
-  <a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a>
-  <p class="under">US$6,99 · pago único · acceso inmediato</p>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <h2>Todo lo que necesitas, en un solo lugar</h2>
-  <div class="grid g3">
-    <div class="card ph"><div class="em">📘</div><h3>66 recetas por etapa</h3><p>De los 6 meses a los 2 años, separadas por fase, con ingredientes, preparación, textura y tiempo.</p></div>
-    <div class="card ph s"><div class="em">🗓️</div><h3>12 semanas de menús</h3><p>Menús listos semana a semana, con listas de compras para que no tengas que improvisar.</p></div>
-    <div class="card ph y"><div class="em">🛡️</div><h3>Cortes seguros + 3 bonos</h3><p>Guía de cortes seguros, primeros auxilios por atragantamiento, 20 postres y meriendas sin azúcar y un planner.</p></div>
+<!-- 1 · HERO -->
+<section class="hero" id="topo">
+  <div class="chuva-pao" aria-hidden="true"><span style="--x:6%;--t:26px;--d:13s;--a:0s;--v:20px;--r:200deg">🍎</span><span style="--x:22%;--t:22px;--d:15s;--a:3s;--v:-30px;--r:-160deg">🥕</span><span style="--x:38%;--t:28px;--d:12s;--a:6s;--v:25px;--r:240deg">🍎</span><span style="--x:54%;--t:24px;--d:16s;--a:1.5s;--v:-20px;--r:180deg">🥕</span><span style="--x:68%;--t:26px;--d:14s;--a:4.5s;--v:35px;--r:-220deg">🍎</span><span style="--x:82%;--t:22px;--d:13s;--a:7.5s;--v:-25px;--r:160deg">🥕</span><span style="--x:92%;--t:28px;--d:17s;--a:9s;--v:15px;--r:-200deg">🍎</span><span style="--x:14%;--t:22px;--d:15s;--a:10s;--v:-35px;--r:220deg">🥕</span></div>
+  <h1><em>66 recetitas</em> separadas por etapa para que tu bebé aprenda a comer de todo</h1>
+  <div class="hero-pills">
+    <div class="hero-pill"><i class="emo">⏰</i><span>Listas en 3 a 25 minutos</span></div>
+    <div class="hero-pill"><i class="emo">👶</i><span>Del 6º mes a los 2 años</span></div>
+    <div class="hero-pill"><i class="emo">🛒</i><span>Lista de compras incluida</span></div>
+    <div class="hero-pill"><i class="emo">🥄</i><span>Textura justa para cada etapa</span></div>
   </div>
-</div></section>
+  <!-- PLACEHOLDER-VIDEO-HERO: el original tiene aquí un video vertical 9:16 (VSL de ~330px). Aún no hay video propio; se muestra la portada del producto. Para añadirlo: reemplazar la <img class="hero-img"> por un <video> con las mismas medidas. -->
+  <img class="hero-img" src="assets/portada.webp" alt="Portada del Menú Sin Berrinches de Cucharita Contenta" width="600" height="600">
+  <p class="hero-sub"><strong>66 recetas</strong> divididas en menús por edad, <strong>de los 6 meses a los 2 años</strong>, con lista de compras lista y <strong>12 semanas de menú</strong> ya armadas.</p>
+  <!-- PLACEHOLDER-AVATARES-PRUEBA-SOCIAL: el original muestra 4–5 fotos de mamás junto al contador. Sin fotos propias: solo texto. -->
+  <div class="prova-mini"><p><b>+15.800 madres</b> ya usan el menú con su bebé.</p></div>
+  <a class="btn buy" href="#">QUIERO MI MENÚ</a>
+  <ul class="trust"><li>🔒 Compra segura</li><li>⚡ Acceso inmediato</li><li>🛡️ 7 días de garantía</li></ul>
+</section>
 
-<section><div class="wrap">
-  <h2>Un camino para cada etapa</h2>
-  <div class="grid g3">
-    <div class="card ph"><div class="em">🥄</div><div class="age">Fase 1 · 6 a 8 meses</div><h3>Primeros Sabores</h3><p>Aplastados y trozos suaves para que tu bebé conozca sabores y texturas sin sustos.</p></div>
-    <div class="card ph s"><div class="em">🍳</div><div class="age">Fase 2 · 9 a 11 meses</div><h3>Nuevas Texturas</h3><p>Trocitos, croquetas y comida para agarrar con la mano: entrena la masticación y la autonomía.</p></div>
-    <div class="card ph y"><div class="em">🍛</div><div class="age">Fase 3 · 1 a 2 años</div><h3>Comida de la Familia</h3><p>El mismo plato de la casa, adaptado. Una sola olla, sin cocinar aparte.</p></div>
+<!-- 2 · DEMO (recetas por dentro) -->
+<section class="demo">
+  <div class="demo-inner">
+    <p class="demo-topo">Del 6º mes a los 2 años</p>
+    <h2>Todo está listo dentro del Menú Sin Berrinches.</h2>
+    <p class="demo-sub">Receta por receta, con la <strong>edad justa</strong>, el tiempo de preparación y el paso a paso.</p>
+    <p class="demo-eyebrow">Mira algunas recetas por dentro</p>
   </div>
-</div></section>
+  <div class="carousel-wrapper"><div class="carousel-track"><div class="carousel-item"><img src="assets/receta-9.webp" alt="Fase 1 · Receta 1: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-10.webp" alt="Fase 1 · Receta 2: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-11.webp" alt="Fase 1 · Receta 3: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-12.webp" alt="Fase 1 · Receta 4: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-45.webp" alt="Fase 2 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item"><img src="assets/receta-75.webp" alt="Fase 3 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-9.webp" alt="Fase 1 · Receta 1: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-10.webp" alt="Fase 1 · Receta 2: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-11.webp" alt="Fase 1 · Receta 3: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-12.webp" alt="Fase 1 · Receta 4: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-45.webp" alt="Fase 2 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div><div class="carousel-item" aria-hidden="true"><img src="assets/receta-75.webp" alt="Fase 3 · Receta 7: página de receta del Menú Sin Berrinches" width="662" height="524" loading="lazy"></div></div></div>
+  <div class="demo-cta"><a class="btn buy" href="#">QUIERO MI MENÚ</a></div>
+</section>
 
-<section class="alt"><div class="wrap">
-  <h2>Un vistazo a lo que hay dentro</h2>
-  <div class="carousel">
-    <div class="card"><div class="em">🎃</div><h3>Puré de calabaza con pollo deshebrado</h3><small>15 min · Fase 1</small></div>
-    <div class="card"><div class="em">🥑</div><h3>Aguacate aplastado con banana</h3><small>3 min · Fase 1</small></div>
-    <div class="card"><div class="em">🥦</div><h3>Arbolitos de brócoli al vapor</h3><small>10 min · Fase 1</small></div>
-    <div class="card"><div class="em">🍳</div><h3>Tortilla en tiritas con espinaca</h3><small>10 min · Fase 2</small></div>
-    <div class="card"><div class="em">🐟</div><h3>Croquetas de pescado con papa</h3><small>20 min · Fase 2</small></div>
-    <div class="card"><div class="em">🥞</div><h3>Tortitas de banana y avena</h3><small>10 min · Fase 2</small></div>
-    <div class="card"><div class="em">🍝</div><h3>Pasta con salsa casera y carne</h3><small>20 min · Fase 3</small></div>
-    <div class="card"><div class="em">🫘</div><h3>Frijolitos con arroz y verduras</h3><small>15 min · Fase 3</small></div>
-    <div class="card"><div class="em">🧁</div><h3>Muffins de zanahoria sin azúcar</h3><small>25 min · Fase 3</small></div>
+<!-- 3 · FASES + recetas -->
+<section class="fases">
+  <span class="fases-olho">Jornada alimentaria</span>
+  <h2>Un menú para cada etapa</h2>
+  <p class="fases-sub">Del primer platito a las comidas en familia.</p>
+  <div class="fases-grade">
+    <div><div class="fases-topo"><i>🥄</i><span>6 a 8 meses</span></div><b>Primeros Sabores</b><small>Aplastados y trozos suaves. Hacia los 7 meses entra la cena.</small></div>
+    <div><div class="fases-topo"><i>🥕</i><span>9 a 11 meses</span></div><b>Nuevas Texturas</b><small>Trocitos blandos, croquetas y comida para agarrar con la mano.</small></div>
+    <div><div class="fases-topo"><i>🍽️</i><span>1 a 2 años</span></div><b>Comida de la Familia</b><small>El mismo plato de la casa, adaptado para él. Una sola olla, sin cocinar aparte.</small></div>
   </div>
-  <p class="under">Desliza hacia el lado →</p>
-</div></section>
+  <h2 class="fav-titulo">Algunas de las recetas que vas a encontrar</h2>
+  <!-- PLACEHOLDER-FOTOS-RECETAS: el original usa fotos de platos reales en este carrusel. Sin fotos propias: emoji + nombre + tiempo (datos reales del PDF). -->
+  <div class="fav-janela"><div class="fav-trilho"><figure><div class="fav-emo">🎃</div><figcaption><b>Puré de calabaza con pollo</b>15 min · Fase 1</figcaption></figure><figure><div class="fav-emo">🥑</div><figcaption><b>Aguacate aplastado con banana</b>3 min · Fase 1</figcaption></figure><figure><div class="fav-emo">🥦</div><figcaption><b>Arbolitos de brócoli al vapor</b>10 min · Fase 1</figcaption></figure><figure><div class="fav-emo">🍳</div><figcaption><b>Tortilla en tiritas con espinaca</b>10 min · Fase 2</figcaption></figure><figure><div class="fav-emo">🐟</div><figcaption><b>Croquetas de pescado con papa</b>20 min · Fase 2</figcaption></figure><figure><div class="fav-emo">🥞</div><figcaption><b>Tortitas de banana y avena</b>10 min · Fase 2</figcaption></figure><figure><div class="fav-emo">🍝</div><figcaption><b>Pasta con salsa casera y carne</b>20 min · Fase 3</figcaption></figure><figure><div class="fav-emo">🫘</div><figcaption><b>Frijolitos con arroz y verduras</b>15 min · Fase 3</figcaption></figure><figure><div class="fav-emo">🧁</div><figcaption><b>Muffins de zanahoria sin azúcar</b>25 min · Fase 3</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🎃</div><figcaption><b>Puré de calabaza con pollo</b>15 min · Fase 1</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🥑</div><figcaption><b>Aguacate aplastado con banana</b>3 min · Fase 1</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🥦</div><figcaption><b>Arbolitos de brócoli al vapor</b>10 min · Fase 1</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🍳</div><figcaption><b>Tortilla en tiritas con espinaca</b>10 min · Fase 2</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🐟</div><figcaption><b>Croquetas de pescado con papa</b>20 min · Fase 2</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🥞</div><figcaption><b>Tortitas de banana y avena</b>10 min · Fase 2</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🍝</div><figcaption><b>Pasta con salsa casera y carne</b>20 min · Fase 3</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🫘</div><figcaption><b>Frijolitos con arroz y verduras</b>15 min · Fase 3</figcaption></figure><figure aria-hidden="true"><div class="fav-emo">🧁</div><figcaption><b>Muffins de zanahoria sin azúcar</b>25 min · Fase 3</figcaption></figure></div></div>
+</section>
 
-<section><div class="wrap story">
-  <h2>Si tu hijo escupe, llora o voltea la cara… respira.</h2>
-  <p>Buscas en internet, sigues diez cuentas, escuchas a la suegra, a la vecina y al pediatra — y cada uno dice algo distinto. Preparas la papilla con cariño y vuelve entera en el babero. Llega la culpa.</p>
-  <p>Pero el rechazo al principio es normal: muchos bebés necesitan probar un alimento varias veces antes de aceptarlo. Lo que suele complicar las cosas no es falta de dedicación — es la <b>textura equivocada para la etapa, la presión a la hora de comer y la falta de un plan</b>.</p>
-  <p>Por eso creamos el <b>Menú Sin Berrinches</b>: para que dejes de improvisar y tengas cada semana qué ofrecer, cómo cortarlo y cuánto tarda.</p>
-  <div class="quote">No necesitas ser chef. Necesitas un mapa.</div>
-</div></section>
+<!-- 4 · DOLOR -->
+<section class="dor">
+  <h2>Del 6º mes a los 2 años, tu bebé va a hacer <em>más de 1.000 comidas.</em></h2>
+  <p>Y todos los días la misma pregunta: <strong>“¿qué le doy hoy?”</strong> El puré de frasco resuelve el día, pero siempre tiene el mismo sabor de fábrica. La receta de Pinterest no dice para qué edad sirve. El consejo del grupo de mamás cambia de una mamá a otra. Al final terminamos repitiendo siempre <strong>dos o tres papillas</strong>, sin saber si la textura es la correcta para la etapa.</p>
+  <p><strong>El problema no eres tú.</strong> Es que nadie te entregó un camino listo.</p>
+  <p>El <strong>Menú Sin Berrinches</strong> es ese camino: abres la fase de tu bebé y ya sabes qué servir en cada comida del día, con la textura justa para su edad.</p>
+  <a class="btn buy" href="#">QUIERO MI MENÚ</a>
+</section>
 
-<section class="alt"><div class="wrap">
-  <h2>Es ideal para ti si…</h2>
-  <ul class="checks">
-    <li>✅ Estás empezando la alimentación complementaria y no sabes por dónde empezar</li>
-    <li>✅ Tu hijo rechaza casi todo y ya no sabes qué intentar</li>
-    <li>✅ Tienes poco tiempo y quieres recetas de 15–20 minutos</li>
-    <li>✅ Quieres comida de verdad, sin sal ni azúcar agregados</li>
-    <li>✅ Te da miedo el atragantamiento y quieres saber cómo cortar cada alimento</li>
-    <li>✅ Quieres dejar de cocinar aparte para el bebé</li>
-  </ul>
-  <a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a>
-</div></section>
+<!-- 5 · IDEAL PARA TI -->
+<section class="ideal">
+  <h2 class="ideal-titulo">Ideal para ti, mamá que:</h2>
+  <div class="ideal-card-wrap"><div class="ideal-card"><div class="card-icon-img">🥣</div><h3>Quiere acertar con la primera papilla</h3><p>Tu bebé está empezando ahora y no quieres probar a ciegas. Quieres seguir algo listo, hecho para esta etapa.</p></div></div><div class="ideal-card-wrap"><div class="ideal-card"><div class="card-icon-img">⏰</div><h3>No tiene tiempo para pensar qué cocinar</h3><p>Entre la rutina y el cansancio, sobra poco tiempo. Aquí la semana ya viene definida, con la lista de compras lista.</p></div></div><div class="ideal-card-wrap"><div class="ideal-card"><div class="card-icon-img">🛡️</div><h3>Quiere ofrecer comida con seguridad</h3><p>Quieres saber la textura y el alimento correctos para cada etapa, y cómo cortarlos, en vez de intentar adivinar.</p></div></div><div class="ideal-card-wrap"><div class="ideal-card"><div class="card-icon-img">🍽️</div><h3>Está cansada de repetir la misma papilla</h3><p>Son 66 recetas y el menú cambia cada semana, sin que tengas que pensar en nada.</p></div></div><div class="ideal-card-wrap"><div class="ideal-card"><div class="card-icon-img">🌱</div><h3>Quiere verlo crecer comiendo bien</h3><p>Del primer puré a los 2 años, sabes exactamente qué ofrecer en cada etapa.</p></div></div>
+  <div class="ideal-cta"><a class="btn buy" href="#">QUIERO EMPEZAR HOY</a></div>
+</section>
 
-<section><div class="wrap">
-  <h2>Cómo funciona</h2>
-  <div class="grid g4">
-    <div class="card step"><b class="n">1</b><p>Compra de forma segura en Hotmart</p></div>
-    <div class="card step"><b class="n">2</b><p>Recibe el acceso en tu correo al instante</p></div>
-    <div class="card step"><b class="n">3</b><p>Abre la fase de tu hijo y sigue el menú de la semana</p></div>
-    <div class="card step"><b class="n">4</b><p>Usa la lista de compras y cocina en pocos minutos</p></div>
+<!-- 6 · PRÁCTICO -->
+<section class="prat">
+  <h2>Menú, receta y paso a paso. <em>Todo en tu celular.</em></h2>
+  <p class="prat-sub">Cada semana ya viene armada: las comidas del día, la lista de compras y las sustituciones si lo rechaza. <strong>Sin pensar qué hacer</strong> a cada rato.</p>
+  <!-- PLACEHOLDER-MOCKUP-CELULAR: el original muestra un celular con la app. Sin mockup propio: se muestra una página real del menú semanal del PDF. -->
+  <div class="prat-img"><img src="assets/menu-semana.webp" alt="Menú semanal de la Fase 1 del Menú Sin Berrinches" width="662" height="431" loading="lazy"></div>
+  <div class="prat-passos">
+    <div><b>1</b><p><strong>Abre la fase de tu bebé.</strong> ¿Ya empezó la alimentación complementaria? Entra en la fase en la que está ahora.</p></div>
+    <div><b>2</b><p><strong>Haz las compras de la semana.</strong> La lista viene lista, por fase.</p></div>
+    <div><b>3</b><p><strong>Cocina el domingo.</strong> Congela porciones. En el día, cada receta sale en 3 a 25 minutos.</p></div>
+    <div><b>4</b><p><strong>¿Lo rechazó?</strong> Usa la tabla de sustituciones y vuelve a ofrecerlo otro día: al principio es normal.</p></div>
   </div>
-</div></section>
+  <a class="btn buy" href="#">QUIERO MI MENÚ</a>
+</section>
 
-<section class="alt"><div class="wrap">
-  <h2>Qué recibes</h2>
-  <ul class="list">
-    <li>📘 66 recetas separadas por fase, con ingredientes, preparación, textura y tiempo</li>
-    <li>🗓️ 12 semanas de menús listos (4 por fase): desayuno, almuerzo, merienda y cena</li>
-    <li>🛒 Listas de compras por fase</li>
-    <li>🔄 Tabla de sustituciones (alergias y lo que tengas en casa)</li>
-    <li>🛡️ Guía de seguridad: arcadas vs. atragantamiento, cortes seguros y alérgenos</li>
-    <li>📱 PDF para leer en el celular e imprimir</li>
-  </ul>
-  <h2 style="margin-top:40px">Y además, 3 bonos</h2>
-  <div class="grid g3">
-    <div class="card bonus"><div class="t">🎁 Bono 1</div><h3>Guía de Primeros Auxilios por Atragantamiento</h3><p>El paso a paso para bebés y niños, con cartel para la nevera.</p></div>
-    <div class="card bonus"><div class="t">🎁 Bono 2</div><h3>20 Postres y Meriendas Sin Azúcar</h3><p>Dulces endulzados solo con fruta, con la edad mínima en cada receta.</p></div>
-    <div class="card bonus"><div class="t">🎁 Bono 3</div><h3>Planner de Alimentación Complementaria</h3><p>Registra exposiciones, alérgenos e hitos — y llévalo al pediatra.</p></div>
+<!-- 7 · PRODUCTO -->
+<section class="produto">
+  <p class="produto-eyebrow">Recibirás acceso inmediato a:</p>
+  <div class="produto-inner">
+    <img class="produto-img" src="assets/portada.webp" alt="Menú Sin Berrinches" width="600" height="600" loading="lazy">
+    <h2 class="produto-nome">Menú Sin Berrinches</h2>
+    <div class="produto-divider"></div>
+    <ul class="checklist"><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>66 recetas organizadas por edad</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>12 semanas de menú listas, de los 6 meses a los 2 años</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Recetas listas en 3 a 25 minutos</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Desayuno, almuerzo, merienda y cena organizados</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Lista de compras y tabla de sustituciones</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Guía de seguridad: cortes seguros, arcadas vs. atragantamiento</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Acceso inmediato en PDF, para el celular o para imprimir</span></li></ul>
   </div>
-</div></section>
+</section>
 
-<section><div class="wrap guar">
-  <div class="seal"><b>7</b>días</div>
-  <p><b>Garantía incondicional de 7 días.</b> Si sientes que el material no te ayudó, solicita el reembolso directamente en Hotmart y te devuelven el 100% de tu dinero. Sin preguntas, sin complicaciones.</p>
-  <a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a>
-</div></section>
+<!-- 8 · BONOS -->
+<section class="bonus-bridge">
+  <p class="bridge-eyebrow">Y eso no es todo</p>
+  <p class="bridge-sub">también recibirás…</p>
+  <h2 class="bridge-titulo">3 BONOS<br>INCLUIDOS</h2>
+</section>
+<section class="bonuses"><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-1.webp" alt="Guía de Primeros Auxilios por Atragantamiento" width="662" height="936" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #1</span><h3>Guía de Primeros Auxilios por Atragantamiento</h3><div class="bonus-divider"></div><p>El paso a paso para bebés y niños, con cartel para la nevera, para que puedas actuar con calma si lo necesitas.</p></div></div><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-2.webp" alt="20 Postres y Meriendas Sin Azúcar" width="662" height="936" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #2</span><h3>20 Postres y Meriendas Sin Azúcar</h3><div class="bonus-divider"></div><p>Dulces endulzados solo con fruta, con la edad mínima en cada receta. Él también merece un dulce, sin que te preocupes.</p></div></div><div class="bonus-card"><div class="bonus-img-area"><img src="assets/bono-3.webp" alt="Planner de Alimentación Complementaria" width="662" height="936" loading="lazy"></div><div class="bonus-body"><span class="bonus-num-tag">Bono #3</span><h3>Planner de Alimentación Complementaria</h3><div class="bonus-divider"></div><p>Registra exposiciones, alérgenos e hitos, como la primera fruta o la primera vez comiendo solo, y llévalo al pediatra.</p></div></div></section>
 
-<section class="alt" id="precio"><div class="wrap">
-  <div class="price">
-    <p style="font-weight:800">Todo esto por</p>
-    <div class="v">US$6,99</div>
-    <p class="under">pago único · acceso inmediato</p>
-    <ul>
-      <li>✅ 66 recetas en 3 fases</li>
-      <li>✅ 12 semanas de menús + listas de compras</li>
-      <li>✅ Guía de seguridad y tabla de sustituciones</li>
-      <li>✅ 3 bonos</li>
-    </ul>
-    <a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a>
-    <p class="pay">Compra segura con Hotmart · medios de pago según tu país</p>
+<!-- 9 · TESTIMONIOS -->
+<section class="depoimentos">
+  <div class="depo-topo">
+    <h2>Mira lo que dicen las mamás que usan el Menú Sin Berrinches</h2>
+    <div class="depo-banner">
+      <svg class="l" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l6 2M5 3l5 5M12 2v6"/></svg>
+      <span class="depo-pill"><b>+15.800 madres</b> ya han elegido el Menú Sin Berrinches</span>
+      <svg class="r" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l6 2M5 3l5 5M12 2v6"/></svg>
+    </div>
   </div>
-</div></section>
+  <p class="depo-arraste">Desliza hacia un lado y ve más →</p>
+  <div class="depo-carousel-wrapper"><div class="depo-carousel-track">
+    <div class="depo-carousel-item"><img src="assets/testimonio-1.webp" alt="Testimonio de María Camila Díaz: «Me encanta el contenido porque está todo organizado por edad. Mi bebé tiene 7 meses y por fin dejé de sentirme perdida con el almuerzo y la cena.»" width="984" height="980" loading="lazy"></div>
+    <!-- PLACEHOLDER-TESTIMONIOS-2-A-N: el original tiene más capturas de chat en este carrusel. Añadir aquí más <div class="depo-carousel-item"><img ...></div> cuando haya capturas reales. -->
+  </div></div>
+  <div class="depo-cta"><a class="btn buy" href="#">QUIERO EMPEZAR HOY</a></div>
+</section>
 
-<section><div class="wrap guar">
-  <div class="seal"><b>7</b>días</div>
-  <p><b>Garantía incondicional de 7 días.</b> Si sientes que el material no te ayudó, solicita el reembolso directamente en Hotmart y te devuelven el 100% de tu dinero. Sin preguntas, sin complicaciones.</p>
-</div></section>
-
-<section class="alt"><div class="wrap story">
-  <h2>Sobre Cucharita Contenta</h2>
-  <p>Cucharita Contenta nació de una idea sencilla: <b>una cucharada feliz vale más que cuatro forzadas.</b> Reunimos las recomendaciones de organismos como la OMS y la Academia Americana de Pediatría sobre alimentación complementaria en menús prácticos, para la vida real de quien tiene poco tiempo.</p>
-</div></section>
-
-<section><div class="wrap">
-  <h2>Cómo acceder</h2>
-  <div class="grid g3">
-    <div class="card step"><b class="n">1</b><p>Finaliza la compra</p></div>
-    <div class="card step"><b class="n">2</b><p>Revisa tu correo (y la carpeta de spam)</p></div>
-    <div class="card step"><b class="n">3</b><p>Descarga el PDF y empieza hoy</p></div>
+<!-- 10 · PLAN / PRECIO -->
+<div class="planos-bridge"><p>Asegura ahora el menú completo de tu bebé:</p><span class="arrow-bounce" aria-hidden="true">↓</span></div>
+<section class="planos">
+  <div class="plano-card">
+    <div class="plano-titulo">MENÚ<br>COMPLETO</div>
+    <div class="plano-body">
+      <img class="plano-img" src="assets/portada.webp" alt="Menú Sin Berrinches con 3 bonos" width="600" height="600" loading="lazy">
+      <p class="plano-sub">Todo lo que recibes en el Menú Completo:</p>
+      <ul class="checklist"><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Menú Sin Berrinches completo, con las 66 recetas</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>12 semanas de menú y listas de compras</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Guía de seguridad y tabla de sustituciones</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #1 · Guía de Primeros Auxilios por Atragantamiento</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #2 · 20 Postres y Meriendas Sin Azúcar</span></li><li><span class="check-ico"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></span><span>Bono #3 · Planner de Alimentación Complementaria</span></li></ul>
+      <div class="preco-stack">
+        <p class="preco-hoje-label">Tu acceso completo por</p>
+        <div class="preco-valor"><span class="m">US$</span><span class="n">6,99</span></div>
+        <p class="preco-ancora">Pago único. Menú completo + 3 bonos incluidos.</p>
+      </div>
+      <a class="btn buy" href="#">ASEGURAR MI ACCESO AHORA</a>
+      <div class="selos">
+        <div class="selo-item"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Compra 100% segura</span></div>
+        <div class="selo-item"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Acceso inmediato en tu correo</span></div>
+        <div class="selo-item"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg><span>Garantía de 7 días</span></div>
+      </div>
+      <p class="atencao">En la página de pago podrás sumar, si quieres, complementos opcionales de US$4,99 cada uno.</p>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section class="alt"><div class="wrap">
+<!-- 11 · GARANTÍA -->
+<section class="garantia">
+  <div class="garantia-selo"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg><span>Garantía de 7 días</span></div>
+  <h2>Tienes 7 días para probarlo con tu bebé</h2>
+  <p>Accede, prepara dos o tres recetas y mira si lo acepta. Después decides. Si no tiene sentido para ti, solicita el reembolso en Hotmart dentro de los 7 días.</p>
+  <div class="gar-lista">
+    <div class="gar-item"><div class="gar-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></div><div><strong>100% del valor devuelto</strong><span>El valor vuelve íntegro</span></div></div>
+    <div class="gar-item"><div class="gar-ico"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><div><strong>Sin preguntas difíciles</strong><span>No tienes que explicar por qué desististe</span></div></div>
+    <div class="gar-item"><div class="gar-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></div><div><strong>Sin burocracia</strong><span>Una solicitud en Hotmart y listo</span></div></div>
+  </div>
+  <a class="btn buy" href="#">QUIERO MI MENÚ</a>
+</section>
+
+<!-- 12 · AUTORA -->
+<section class="autoridade">
+  <div class="autoridade-inner">
+    <img src="assets/chef-laurita.webp" alt="Chef Laurita, creadora del Menú Sin Berrinches" width="720" height="720" loading="lazy">
+    <div class="autoridade-text">
+      <p class="autoridade-eyebrow">Quién creó el Menú Sin Berrinches:</p>
+      <h2 class="autoridade-nome">Chef Laurita</h2>
+      <p class="autoridade-bio">Chef Laurita creó el <strong>Menú Sin Berrinches</strong> para que la hora de comer deje de ser una batalla: recetas simples, seguras y organizadas por etapa, de los 6 meses a los 2 años, reunidas en un solo lugar.</p>
+      <p class="autoridade-bio">Cada receta indica la textura, el tiempo y el paso a paso, y cada semana viene armada con su lista de compras, para que no tengas que improvisar.</p>
+      <p class="autoridade-bio">Todo sigue las recomendaciones internacionales sobre alimentación complementaria: <strong>sin sal agregada antes de 1 año y sin azúcar agregada antes de los 2 años.</strong></p>
+      <p class="autoridade-quote">“No necesitas ser chef. Necesitas un mapa.”</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · CÓMO FUNCIONA EL ACCESO -->
+<section class="acesso">
+  <h2>Cómo funciona el acceso</h2>
+  <p class="acesso-sub">Desde que pagas hasta la primera papilla.</p>
+  <div class="passos">
+    <div class="passo"><div class="passo-ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><div class="passo-txt"><span class="passo-num">Paso 1</span><h3>Pagas</h3>En la página de pago segura de Hotmart, con los medios de pago disponibles en tu país.</div></div>
+    <div class="passo"><div class="passo-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div class="passo-txt"><span class="passo-num">Paso 2</span><h3>Llega a tu correo</h3>Apenas se confirma el pago. <strong>Sin espera.</strong> Revisa también la carpeta de spam.</div></div>
+    <div class="passo"><div class="passo-ico"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg></div><div class="passo-txt"><span class="passo-num">Paso 3</span><h3>Eliges cómo usarlo</h3>En el celular o impreso en la cocina. Es un PDF para <strong>tenerlo siempre.</strong></div></div>
+    <div class="passo"><div class="passo-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></div><div class="passo-txt"><span class="passo-num">Paso 4</span><h3>Abres la fase de tu bebé</h3>La <strong>lista de compras ya viene lista.</strong> Hoy mismo puedes empezar.</div></div>
+  </div>
+</section>
+
+<!-- 14 · FAQ -->
+<section class="faq" id="faq">
   <h2>Preguntas frecuentes</h2>
-  <details><summary>¿Para qué edad es?</summary><p>De 6 meses a 2 años, dividido en 3 fases. Empiezas por la fase de tu hijo.</p></details>
-  <details><summary>¿Sirve para BLW (baby-led weaning)?</summary><p>Sí. Cada receta indica la textura y la forma, tanto para cuchara como para comer con la mano (BLW o método mixto).</p></details>
-  <details><summary>¿Las recetas llevan sal o azúcar?</summary><p>No. Seguimos las recomendaciones internacionales: sin sal agregada antes de 1 año y sin azúcar agregada antes de los 2 años. En la Fase 3 te mostramos cómo usar muy poca sal, solo en la comida familiar.</p></details>
-  <details><summary>Mi hijo tiene alergias. ¿Puedo usarlo?</summary><p>Incluye una tabla de sustituciones, pero ante una alergia diagnosticada sigue siempre las indicaciones del pediatra o alergólogo.</p></details>
-  <details><summary>¿Recibo algo físico?</summary><p>No. Es material digital (PDF) que puedes imprimir.</p></details>
-  <details><summary>¿Reemplaza al pediatra?</summary><p>No. Es material educativo que complementa el seguimiento con el pediatra o nutricionista.</p></details>
-  <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días de garantía para pedir el reembolso íntegro.</p></details>
-</div></section>
-
-<section><div class="wrap" style="text-align:center">
-  <h2>Tu hijo no tiene que comérselo todo hoy.<br>Necesita un camino.</h2>
-  <a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a>
-  <p class="under">US$6,99 · acceso inmediato · garantía de 7 días</p>
-</div></section>
+  <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Y si mi bebé no acepta las recetas?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">Que un bebé rechace una comida nueva es normal: muchos necesitan probarla varias veces. Por eso el menú trae 66 recetas separadas por etapa y una tabla de sustituciones: si una no funciona, tienes otra opción lista. Y si aun así no funciona para ustedes, tienes 7 días para pedir el reembolso.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Desde qué edad puedo usarlo?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">Desde los 6 meses, cuando empieza la alimentación complementaria. El menú acompaña por fases hasta los 2 años.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Cómo sé que la textura es la correcta para su etapa?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">No tienes que decidirlo. El menú está dividido en 3 fases y cada receta indica la textura, tanto para cuchara como para comer con la mano (BLW o método mixto). Abres la fase de tu bebé y haces lo que está ahí.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Necesito saber cocinar o conseguir ingredientes difíciles?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">No. Las recetas usan ingredientes de mercado común y el paso a paso es simple, escrito para quien cocina con poco tiempo. Además hay una tabla de sustituciones para cuando falte algo en casa.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Cuánto tiempo toma preparar una receta?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">Cada receta indica su tiempo, de 3 a 25 minutos. Un truco: cocina 2 o 3 recetas el domingo y congela porciones para la semana.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>Ya empecé la alimentación complementaria. ¿Todavía vale la pena?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">Sí. El menú está organizado por fase, no desde cero. Entras en la fase en la que está tu bebé ahora y sigues desde ahí, hasta los 2 años.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Las recetas llevan sal o azúcar?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">No. Seguimos las recomendaciones internacionales: sin sal agregada antes de 1 año y sin azúcar agregada antes de los 2 años. En la Fase 3 te mostramos cómo usar muy poca sal, solo en la comida familiar.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>Mi hijo tiene alergias. ¿Puedo usarlo? ¿Reemplaza al pediatra?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">Incluye una tabla de sustituciones, pero ante una alergia diagnosticada sigue siempre las indicaciones del pediatra o alergólogo. Es material educativo que complementa, y no reemplaza, el seguimiento médico o nutricional.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Recibo algo físico?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">No. Es material digital (PDF) que puedes leer en el celular o imprimir.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿La compra es segura? ¿Qué formas de pago hay?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">Sí. Pagas en Hotmart, una plataforma de pago segura. Los medios de pago disponibles dependen de tu país. Y tienes 7 días de garantía.</div></div><div class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span>¿Y si no me gusta?</span><span class="faq-arrow">▼</span></button><div class="faq-answer">Tienes 7 días de garantía incondicional. Accedes, lo pruebas con tu bebé y, si no tiene sentido para ti, solicitas el reembolso íntegro en Hotmart. Sin burocracia y sin preguntas difíciles.</div></div>
+  <div class="demo-cta"><a class="btn buy" href="#">QUIERO MI MENÚ</a></div>
+</section>
 
 <footer>
-  <p>© Cucharita Contenta · Este material es educativo y no reemplaza la orientación médica ni nutricional.</p>
+  <p><strong>Copyright 2026 | Cucharita Contenta · Menú Sin Berrinches</strong></p>
+  <p>Este material es educativo y no reemplaza la orientación médica ni nutricional. Ante alergias o dudas de salud, consulta siempre al pediatra o al profesional que acompaña a tu hijo.</p>
   <p>Contacto: <a class="mail" href="mailto:inversionesdigitalesdv@gmail.com">inversionesdigitalesdv@gmail.com</a></p>
   <p class="legal"><a href="#terminos">Términos de uso</a> · <a href="#privacidad">Política de privacidad</a></p>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn buy" href="#">QUIERO EL MENÚ SIN BERRINCHES</a></div>
+<div class="stick" id="stick"><div><b>US$6,99</b>Menú completo + 3 bonos</div><a class="btn buy" href="#">ASEGURAR ACCESO</a></div>
 
 <script>
-  // >>> Reemplaza por la URL de checkout de Hotmart <<<
+  // >>> URL de checkout de Hotmart <<<
   const CHECKOUT_URL = "https://pay.hotmart.com/U108800792G?off=9wno1ftg&checkoutMode=10";
   // pasa UTMs/fbclid de la URL al checkout
   function checkoutHref(){
@@ -274,8 +466,11 @@ img{max-width:100%;height:auto}
     a.href = checkoutHref();
     a.addEventListener("click", ()=>{ if (window.fbq) fbq("track","InitiateCheckout",{value:6.99,currency:"USD"}); });
   });
-  const st = document.getElementById("sticky"), hero = document.getElementById("topo");
+  const st = document.getElementById("stick"), hero = document.getElementById("topo");
   addEventListener("scroll", ()=>{ st.classList.toggle("show", scrollY > hero.offsetHeight); }, {passive:true});
+  document.querySelectorAll(".faq-question").forEach(b=>b.addEventListener("click", ()=>{
+    const it=b.parentElement, o=it.classList.toggle("open"); b.setAttribute("aria-expanded", o);
+  }));
 </script>
 </body>
 </html>
